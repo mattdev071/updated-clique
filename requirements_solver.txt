@@ -1,0 +1,13 @@
+# Additional requirements for the CliqueAI optimized solver
+# Install with: pip install -r requirements_solver.txt
+
+# Core optimization dependencies
+numba>=0.58.0
+numpy>=1.21.0
+
+# Optional performance enhancements
+scipy>=1.9.0  # For additional graph algorithms if needed
+
+# Development and testing
+pytest>=7.0.0  # For running tests
+pytest-benchmark>=4.0.0  # For performance benchmarking

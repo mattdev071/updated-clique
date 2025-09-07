@@ -1,0 +1,27 @@
+# Additional requirements for diverse CliqueAI miners
+# Install with: pip install -r requirements_diverse_miners.txt
+
+# Already included in base requirements.txt:
+# numpy>=1.21.0
+# networkx==3.4.2
+# bittensor>=9.8.2
+
+# Enhanced numerical computing for metaheuristic algorithms
+scipy>=1.9.0
+
+# Statistical and probabilistic computing
+scikit-learn>=1.1.0  # For advanced clustering and analysis
+
+# Performance monitoring and optimization
+psutil>=5.9.0  # For system resource monitoring
+
+# Optional: Advanced graph analysis (if needed)
+# igraph>=0.10.0  # Alternative graph library with more algorithms
+# python-louvain>=0.16  # For community detection algorithms
+
+# Development and testing
+pytest>=7.0.0
+pytest-benchmark>=4.0.0
+
+# Note: numba is already included in requirements_solver.txt
+# The diverse miners can work without numba but will be slower
